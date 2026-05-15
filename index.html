@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Signage Musholla - Premium Minimalist</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-overlay"></div>
+
+    <main class="container">
+        <!-- Hero Section: Clock & Date -->
+        <section class="hero-left">
+            <div class="time-display" id="clock">--:--</div>
+            <div class="date-display" id="date-masehi">Memuat Tanggal...</div>
+            <div class="hijri-date" id="date-hijri">Memuat Hijriah...</div>
+        </section>
+
+        <!-- Hero Section: Next Prayer Card -->
+        <section class="hero-right">
+            <div class="next-prayer-card">
+                <div class="next-label">Selanjutnya</div>
+                <div class="next-name" id="next-name">...</div>
+                <div class="next-time" id="next-time">--:--</div>
+                <div class="countdown" id="countdown">Menuju Adzan: --:--:--</div>
+            </div>
+        </section>
+
+        <!-- Prayer Schedule Grid -->
+        <section class="prayer-grid">
+            <div class="prayer-item">
+                <div class="p-name">Subuh</div>
+                <div class="p-time">04:34</div>
+            </div>
+            <div class="prayer-item">
+                <div class="p-name">Terbit</div>
+                <div class="p-time">05:51</div>
+            </div>
+            <div class="prayer-item">
+                <div class="p-name">Dzuhur</div>
+                <div class="p-time">11:51</div>
+            </div>
+            <div class="prayer-item">
+                <div class="p-name">Ashar</div>
+                <div class="p-time">15:13</div>
+            </div>
+            <div class="prayer-item">
+                <div class="p-name">Maghrib</div>
+                <div class="p-time">17:47</div>
+            </div>
+            <div class="prayer-item">
+                <div class="p-name">Isya</div>
+                <div class="p-time">18:59</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Marquee -->
+    <footer class="footer">
+        <div class="marquee">
+            <span class="arabic-text">وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَا إِلَى اللَّهِ وَعَمِلَ صَالِحًا</span>
+            "Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah, mengerjakan amal yang saleh..." (QS. Fussilat: 33)
+            &nbsp; | &nbsp; 
+            <span class="arabic-text">الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ</span>
+            "Shalat itu lebih baik daripada tidur."
+            &nbsp; | &nbsp; 
+            Jagalah Kebersihan Musholla, Kebersihan Sebagian Dari Iman.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
